@@ -161,7 +161,7 @@
   .section-title {
     font-size: 24px;
     margin-bottom: 20px;
-  }
+}
 
   .timeline::before {
     left: 15px;

@@ -173,3 +173,9 @@
     font-size: 11px;
   }
 }
+.text-black {
+  color: black !important;
+}
+.location-icon {
+  color: #999 !important;
+}

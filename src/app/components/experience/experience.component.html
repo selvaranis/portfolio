@@ -10,7 +10,14 @@
       <div class="experience-header">
         <div class="header-left">
           <h3 class="position">{{ exp.position }}</h3>
-          <p class="company">{{ exp.company }}</p>
+          <p class="company">
+            {{ exp.company }}
+            <span class="text-black">
+              |
+              <i class="fa-solid fa-location-dot location-icon"></i>
+              <span class="location-icon">{{ exp.location }}</span>
+            </span>
+          </p>
         </div>
         <span class="duration">{{ exp.duration }}</span>
       </div>

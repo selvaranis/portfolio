@@ -14,6 +14,7 @@ interface ExperienceItem {
   company: string;
   position: string;
   duration: string;
+  location: string;
   description: string[];
 }
 
@@ -47,9 +48,25 @@ export class ExperienceComponent {
   constructor(private sanitizer: DomSanitizer) {}
   experiences: ExperienceItem[] = [
     {
+      company: "Anura Infotech",
+      position: "UI Lead",
+      duration: "Jan'2026 - Nov'2026",
+      location: "Pune",
+      description: [
+        "Lead frontend development for enterprise web applications, driving architecture decisions across Angular and React.js codebases.",
+        "Spearheaded migration of key Angular modules to React.js, building reusable functional components with React Hooks and Context API",
+        "Architect and develop scalable SPA solutions using Angular (v14+), React.js, TypeScript, HTML5, and CSS3",
+        "Established a shared component library adopted across Angular and React teams, reducing duplicate UI development effort ",
+        "Mentor developers on React fundamentals, Hooks-based patterns, and modern JavaScript/TypeScript best practices",
+        "Partner with backend teams to integrate RESTful and GraphQL APIs across both Angular and React modules",
+        "Enforce WCAG 2.1 accessibility standards and cross-browser compatibility across all UI deliverables",
+      ],
+    },
+    {
       company: "Saksoft Limited",
       position: "Lead Technologist",
       duration: "Mar'2022 - Jan'2026",
+      location: "Chennai",
       description: [
         "Designed and developed <strong>scalable, high-performance Single Page Applications (SPA)</strong> using <strong>Angular v8/v11/v14+, TypeScript, HTML5, CSS3</strong> and <strong>Bootstrap</strong>.",
         "Led front-end architecture decisions, ensuring modular, reusable, and maintainable code using best practices and design patterns.",
@@ -64,6 +81,7 @@ export class ExperienceComponent {
       company: "Infosys Limited",
       position: "Technology Lead",
       duration: "Jul'2018 - Mar'2022",
+      location: "Chennai",
       description: [
         "Re-architected and modernized legacy UI screens into scalable, responsive interfaces using <strong>Angular, HTML5, CSS3, and Bootstrap</strong>, aligning with web standards and best practices",
         "Designed and implemented <strong>reusable, modular UI components</strong> and custom grid systems <strong>(transitioning from 12-column to optimized 8-column layouts)</strong> to enhance layout flexibility and consistency across applications.",
@@ -75,6 +93,7 @@ export class ExperienceComponent {
       company: "Tech Mahindra Private Limited",
       position: "Senior Software Engineer",
       duration: "Sep'2016 - Jul'2018",
+      location: "Chennai",
       description: [
         "Developed <strong>responsive and dynamic user interface screens</strong> from scratch using <strong>Angular 4, TypeScript, HTML5, CSS3</strong> and <strong>Bootstrap</strong>, ensuring scalable and maintainable architecture.",
         "Built <strong>responsive web design (RWD) pages</strong> to ensure optimal user experience across desktop, tablet, and mobile devices.",
@@ -86,6 +105,7 @@ export class ExperienceComponent {
       company: "Cognizant Technology Solutions India Private Limited",
       position: "Programmer Analyst",
       duration: "Aug'2014 - Sep'2016",
+      location: "Chennai",
       description: [
         "Developed and implemented user interface screens to <strong>promote credit card offers</strong> using <strong>HTML5, CSS3, and modern UI practices</strong>, ensuring visually appealing and user-friendly designs.",
         "Built and maintained <strong>reusable styling components</strong>, enhancing consistency and reducing UI development effort.",
@@ -97,6 +117,7 @@ export class ExperienceComponent {
       company: "Scope e-Knowledge Center Private Limited",
       position: "Web Developer",
       duration: "Jul'2013 - Jul'2014",
+      location: "Chennai",
       description: [
         "Developed and maintained websites and promotional pages using <strong>HTML5, CSS3, and jQuery</strong>, supporting end-to-end web strategies for industrial clients.",
         "Contributed to <strong>building digital solutions</strong> that enabled manufacturers and distributors to enhance online presence and drive sales growth.",
@@ -107,6 +128,7 @@ export class ExperienceComponent {
       company: "Sportsinsight Technologies",
       position: "Software Programmer",
       duration: "Apr'2012 - Jun'2013",
+      location: "Chennai",
       description: [
         "Developed and implemented dynamic website pages using WordPress, ensuring <strong>responsive design</strong> and seamless user experience.",
         "Customized <strong>WordPress themes</strong> and layouts to meet business requirements and branding guidelines.",
